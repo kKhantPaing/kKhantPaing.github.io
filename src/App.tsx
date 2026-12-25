@@ -1,3 +1,4 @@
+import { Certifications } from './components/Certifications';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
 import { Navbar } from './components/Navbar';
@@ -14,6 +15,7 @@ export function App() {
         <Projects />
         <Timeline />
         <Skills />
+        <Certifications />
       </main>
       <Footer />
     </div>

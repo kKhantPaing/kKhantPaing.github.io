@@ -1,5 +1,5 @@
 import { ExternalLink } from 'lucide-react';
-import { PROJECTS } from '../data/portfolio';
+import { PROJECTS } from '../data/projects';
 import { GitHubIcon } from './Icons';
 
 export function Projects() {

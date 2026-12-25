@@ -1,5 +1,4 @@
-import { Award } from 'lucide-react';
-import { CERTIFICATIONS, SKILL_GROUPS } from '../data/portfolio';
+import { SKILL_GROUPS } from '../data/skills';
 
 export function Skills() {
   return (
@@ -10,7 +9,7 @@ export function Skills() {
       <div className="mx-auto max-w-5xl px-6">
         <div>
           <h2 className="text-2xl font-semibold tracking-tight text-zinc-50 sm:text-3xl">
-            Skills &amp; Certifications
+            Technical Skills
           </h2>
           <p className="mt-2 text-sm text-zinc-400">
             Core technologies across software engineering, databases, and applied ML.
@@ -38,33 +37,6 @@ export function Skills() {
               </ul>
             </div>
           ))}
-        </div>
-
-        <div className="mt-10">
-          <h3 className="text-sm font-semibold uppercase tracking-wider text-zinc-400">
-            Certifications
-          </h3>
-          <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {CERTIFICATIONS.map((cert) => (
-              <div
-                key={cert.title}
-                className="flex items-start justify-between gap-4 rounded-xl border border-zinc-800/80 bg-zinc-900/40 p-5 transition-colors hover:border-zinc-700"
-              >
-                <div className="flex items-start gap-3">
-                  <Award
-                    className="mt-0.5 h-4 w-4 shrink-0 text-indigo-400"
-                    aria-hidden="true"
-                  />
-                  <span className="text-sm font-medium text-zinc-100">
-                    {cert.title}
-                  </span>
-                </div>
-                <span className="shrink-0 rounded-md border border-zinc-700/60 bg-zinc-800/80 px-2 py-0.5 font-mono text-xs text-zinc-300">
-                  {cert.year}
-                </span>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>

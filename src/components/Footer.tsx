@@ -1,5 +1,5 @@
 import { Mail, MapPin } from 'lucide-react';
-import { CONTACT, HERO } from '../data/portfolio';
+import { CONTACT, HERO } from '../data/profile';
 import { GitHubIcon, LinkedInIcon } from './Icons';
 
 export function Footer() {

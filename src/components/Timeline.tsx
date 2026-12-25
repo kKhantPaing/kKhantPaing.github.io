@@ -1,4 +1,4 @@
-import { TIMELINE, type TimelineCategory } from '../data/portfolio';
+import { EXPERIENCE, type TimelineCategory } from '../data/experience';
 
 const CATEGORY_STYLES: Record<TimelineCategory, string> = {
   Education: 'border-indigo-500/30 bg-indigo-500/10 text-indigo-300',
@@ -23,7 +23,7 @@ export function Timeline() {
         </div>
 
         <ol className="relative mt-10 ml-2 space-y-8 border-l border-zinc-800 pl-7">
-          {TIMELINE.map((item, index) => {
+          {EXPERIENCE.map((item, index) => {
             const isCurrent = index === 0;
             return (
               <li
@@ -58,10 +58,12 @@ export function Timeline() {
                   </span>
                 </h3>
 
-                {item.details && (
-                  <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-zinc-400">
-                    {item.details}
-                  </p>
+                {item.highlights && item.highlights.length > 0 && (
+                  <ul className="mt-2 max-w-2xl list-disc space-y-1.5 pl-4 text-sm leading-relaxed text-zinc-400 marker:text-zinc-600">
+                    {item.highlights.map((bullet) => (
+                      <li key={bullet}>{bullet}</li>
+                    ))}
+                  </ul>
                 )}
               </li>
             );

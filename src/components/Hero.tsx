@@ -1,5 +1,5 @@
 import { ArrowDownRight, Download, Sparkles } from 'lucide-react';
-import { HERO, RESUME_URL, STREAMLIT_APP_URL } from '../data/portfolio';
+import { HERO, RESUME_URL, STREAMLIT_APP_URL } from '../data/profile';
 
 export function Hero() {
   return (

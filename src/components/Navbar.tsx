@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { FileText, Menu, X } from 'lucide-react';
-import { HERO, NAV_LINKS, RESUME_URL } from '../data/portfolio';
+import { HERO, NAV_LINKS, RESUME_URL } from '../data/profile';
 
 export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);

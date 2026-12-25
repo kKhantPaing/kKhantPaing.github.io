@@ -5,6 +5,10 @@ node_modules
 dist
 dist-ssr
 
+# Logs
+logs
+*.log
+
 # Local env files
 *.local
 .env
